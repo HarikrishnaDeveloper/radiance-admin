@@ -22,8 +22,8 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "Radiance Admin",
-  description: "Back office for Radiance — users, subscriptions, questions, categories.",
+  title: "Radience Admin",
+  description: "Back office for Radience — users, subscriptions, questions, categories.",
 };
 
 export default async function RootLayout({

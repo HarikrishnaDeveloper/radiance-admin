@@ -32,12 +32,12 @@ export default async function DashboardLayout({ children }: PropsWithChildren) {
           </svg>
 
           <div className="relative flex items-center justify-between gap-2 py-6 pl-5 pr-3 collapsed:flex-col collapsed:gap-3 collapsed:px-0">
-            <Link href="/" aria-label="Radiance Admin — dashboard" className="flex min-w-0 items-center gap-3">
+            <Link href="/" aria-label="Radience Admin — dashboard" className="flex min-w-0 items-center gap-3">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#fff] shadow-lg shadow-black/20">
                 <Image src="/logo-mark.png" alt="" width={256} height={256} priority className="h-7 w-7" />
               </span>
               <span className="whitespace-nowrap collapsed:hidden">
-                <span className="block text-base font-bold leading-tight">Radiance</span>
+                <span className="block text-base font-bold leading-tight">Radience</span>
                 <span className="block text-xs text-[#fff]/70">Admin panel</span>
               </span>
             </Link>

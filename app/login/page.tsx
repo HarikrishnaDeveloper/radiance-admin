@@ -61,7 +61,7 @@ export default function LoginPage() {
           <div className="pointer-events-none absolute -right-10 -top-10 h-24 w-24 rounded-full border border-slate-400" />
           <div className="pointer-events-none absolute -right-6 -top-6 h-14 w-14 rounded-full bg-[#6d0b86]" />
 
-          <Image src="/logo.png" alt="Radiance" width={900} height={212} priority className="mx-auto h-auto w-48" />
+          <Image src="/logo.png" alt="Radience" width={900} height={212} priority className="mx-auto h-auto w-48" />
           <h1 className="mt-6 text-center text-3xl font-medium text-[#1b1b3a]">Login</h1>
           <p className="mt-2 text-center text-xs text-slate-400">Admin panel</p>
 

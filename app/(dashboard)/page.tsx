@@ -35,7 +35,7 @@ export default async function DashboardPage() {
             <h1 className="mt-3 text-3xl font-light leading-tight">
               Hi <span className="font-bold capitalize">{session.username}</span>,
               <br />
-              here&apos;s <span className="font-bold">Radiance today.</span>
+              here&apos;s <span className="font-bold">Radience today.</span>
             </h1>
             <div className="mt-8 flex items-end justify-between gap-4">
               <div>

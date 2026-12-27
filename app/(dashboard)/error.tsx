@@ -33,7 +33,7 @@ export default function DashboardError({
         </h1>
         <p className="mt-2 text-sm text-slate-500">
           {backendDown
-            ? 'The Radiance backend isn’t responding. Make sure it’s running, then try again.'
+            ? 'The Radience backend isn’t responding. Make sure it’s running, then try again.'
             : 'Something went wrong while loading this page. Trying again usually fixes it.'}
         </p>
         {detail && (
